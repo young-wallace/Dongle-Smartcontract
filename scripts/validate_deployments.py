@@ -4,6 +4,8 @@ import os
 import re
 import sys
 
+import utils.transport
+import utils.session
 def main():
     # Find the repository root
     script_dir = os.path.dirname(os.path.abspath(__file__))
